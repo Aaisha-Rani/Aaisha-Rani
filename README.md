@@ -1,16 +1,130 @@
-## Hi there 👋
+<!-- Header banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6FD8&height=200&section=header&text=Hi%2C%20I'm%20Aaisha%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20GenAI%20%E2%80%A2%20AI%20Governance&descAlignY=60&descSize=18" alt="header"/>
+</p>
 
-<!--
-**Aaisha-Rani/Aaisha-Rani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Data+Scientist+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+with+LLMs%2C+LangChain+%26+AWS+Bedrock;Exploring+AI+Governance+%26+Responsible+AI;Coding+since+school+%F0%9F%92%BB" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aaisha-Rani&label=Profile%20views&color=9b5de5&style=flat-square" alt="profile views"/>
+  <a href="https://github.com/Aaisha-Rani?tab=followers"><img src="https://img.shields.io/github/followers/Aaisha-Rani?label=Followers&style=flat-square&color=c77dff&logo=github" alt="followers"/></a>
+  <a href="https://x.com/aaishae1111"><img src="https://img.shields.io/badge/-@aaishae1111-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌺 About Me
+
+- 💻 Working as a **Data Scientist**
+- 🌱 Currently building an **AI Governance & risk-management framework**
+- 🤖 Into **Generative AI, LLM fine-tuning, NLP & RAG**
+- 🔭 Also explored **Quantum Computing, Deep Learning & Embedded Systems**
+- ⚡ Fun fact: I love **astrophysics, meditation, football** and discovering new things
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,aws,git,github,linux,mysql,php,html,css,js,vscode&perline=7&theme=dark" alt="skills"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/></p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ [AI Governance Frameworks](https://github.com/Aaisha-Rani/ai-governance-frameworks)
+AI governance artifacts and risk-management frameworks based on real-world case studies.
+
+`AI Governance` `Responsible AI` `Risk`
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 [Resume Parsing](https://github.com/Aaisha-Rani/resume-parsing)
+Extracts structured data from PDF resumes with pdfplumber + regex, classifies college tiers and builds datasets for automation.
+
+`Python` `NLP` `pdfplumber`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤗 [GenAI with Hugging Face](https://github.com/Aaisha-Rani/GenAI-With-Hugging-Face-)
+Generative AI experiments using Hugging Face transformers and pipelines.
+
+`Transformers` `LLMs` `GenAI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [Fine-tuning LLMs](https://github.com/Aaisha-Rani/Fine-tuning-LLMs)
+Notebooks on adapting large language models to custom tasks.
+
+`LLMs` `Fine-tuning` `GenAI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ [AWS Bedrock](https://github.com/Aaisha-Rani/AWS-Bedrock) · [GenAI with Cloud](https://github.com/Aaisha-Rani/GenAI-With-Cloud)
+Building GenAI apps on managed cloud foundation models.
+
+`AWS` `Bedrock` `Cloud`
+
+</td>
+<td width="50%" valign="top">
+
+### ⚛️ [Quantum Computing](https://github.com/Aaisha-Rani/Quantum-Computing)
+Hands-on notebooks exploring quantum circuits and algorithms.
+
+`Quantum` `Python`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aaisha-Rani&theme=tokyonight" alt="profile details"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aaisha-Rani&theme=tokyonight" alt="stats"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aaisha-Rani&theme=tokyonight" alt="top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aaisha-Rani&theme=tokyonight&hide_border=true&border_radius=12" alt="streak"/>
+</p>
+
+---
+
+<p align="center">
+  <i>“Keep exploring — the universe is under no obligation to make sense, but code is.”</i> ✨
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6FD8,50:E100FF,100:7F00FF&height=120&section=footer" width="100%"/>
