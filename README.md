@@ -20,11 +20,14 @@
 
 ## 🌺 About Me
 
-- 🧠 Working as an **AI Scientist**, building with LLMs, GenAI and machine learning
-- 🌱 Currently building an **AI Governance & risk-management framework**
-- 🤖 Into **Generative AI, LLM fine-tuning, NLP & RAG**
-- 🔭 Also explored **Quantum Computing, Deep Learning & Embedded Systems**
-- ⚡ Fun fact: I love **astrophysics, meditation, football** and discovering new things
+I'm an **AI Scientist** from India 🇮🇳, coding since school. I design, build and govern AI systems, from fine-tuned LLMs and RAG pipelines to the responsible-AI frameworks that keep them safe, fair and accountable.
+
+- 🧠 **Generative AI & LLMs**: fine-tuning Llama 2, and building RAG pipelines and chatbots with LangChain, OpenAI and Ollama
+- ☁️ **AI on the cloud**: shipping GenAI apps on AWS Bedrock and Amazon SageMaker
+- 🛡️ **AI governance**: risk-management frameworks and checklists for responsible AI, grounded in real-world case studies
+- 📄 **NLP & automation**: resume parsing and structured data extraction from documents
+- 🔬 **Also explored**: deep learning, computer vision, quantum computing and embedded systems
+- 📫 **Let's connect** on [LinkedIn](https://www.linkedin.com/in/aaisha-rani-499a5a128/)
 
 ---
 
