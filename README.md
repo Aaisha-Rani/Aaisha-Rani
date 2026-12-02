@@ -12,6 +12,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Aaisha-Rani&label=Profile%20views&color=9b5de5&style=flat-square" alt="profile views"/>
   <a href="https://github.com/Aaisha-Rani?tab=followers"><img src="https://img.shields.io/github/followers/Aaisha-Rani?label=Followers&style=flat-square&color=c77dff&logo=github" alt="followers"/></a>
+  <a href="https://www.linkedin.com/in/aaisha-rani-499a5a128/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/aaishae1111"><img src="https://img.shields.io/badge/-@aaishae1111-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
@@ -69,18 +70,18 @@ Extracts structured data from PDF resumes with pdfplumber + regex, classifies co
 <tr>
 <td width="50%" valign="top">
 
-### 🤗 [GenAI with Hugging Face](https://github.com/Aaisha-Rani/GenAI-With-Hugging-Face-)
-Generative AI experiments using Hugging Face transformers and pipelines.
+### 🔗 [LangChain RAG & Chatbots](https://github.com/Aaisha-Rani/Langchain)
+Advanced RAG over multiple data sources and a Q&A chatbot using OpenAI and open-source LLMs via Ollama.
 
-`Transformers` `LLMs` `GenAI`
+`LangChain` `RAG` `Ollama`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧠 [Fine-tuning LLMs](https://github.com/Aaisha-Rani/Fine-tuning-LLMs)
-Notebooks on adapting large language models to custom tasks.
+Fine-tuning Llama 2 on a custom dataset, end to end.
 
-`LLMs` `Fine-tuning` `GenAI`
+`Llama 2` `Fine-tuning` `LLMs`
 
 </td>
 </tr>
@@ -88,15 +89,15 @@ Notebooks on adapting large language models to custom tasks.
 <td width="50%" valign="top">
 
 ### ☁️ [AWS Bedrock](https://github.com/Aaisha-Rani/AWS-Bedrock) · [GenAI with Cloud](https://github.com/Aaisha-Rani/GenAI-With-Cloud)
-Building GenAI apps on managed cloud foundation models.
+GenAI apps on AWS using Claude, Llama 2 and Stable Diffusion, plus a SageMaker blog generator.
 
-`AWS` `Bedrock` `Cloud`
+`AWS` `Bedrock` `SageMaker`
 
 </td>
 <td width="50%" valign="top">
 
 ### ⚛️ [Quantum Computing](https://github.com/Aaisha-Rani/Quantum-Computing)
-Hands-on notebooks exploring quantum circuits and algorithms.
+Grover's, Bernstein-Vazirani, quantum teleportation and noise mitigation on real quantum hardware.
 
 `Quantum` `Python`
 
