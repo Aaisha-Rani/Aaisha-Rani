@@ -1,11 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6FD8&height=200&section=header&text=Hi%2C%20I'm%20Aaisha%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20GenAI%20%E2%80%A2%20AI%20Governance&descAlignY=60&descSize=18" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6FD8&height=200&section=header&text=Hi%2C%20I'm%20Aaisha%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Scientist%20%E2%80%A2%20GenAI%20%E2%80%A2%20AI%20Governance&descAlignY=60&descSize=18" alt="header"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Data+Scientist+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+with+LLMs%2C+LangChain+%26+AWS+Bedrock;Exploring+AI+Governance+%26+Responsible+AI;Coding+since+school+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=AI+Scientist+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+with+LLMs%2C+LangChain+%26+AWS+Bedrock;Exploring+AI+Governance+%26+Responsible+AI;Coding+since+school+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 
 ## 🌺 About Me
 
-- 💻 Working as a **Data Scientist**
+- 🧠 Working as an **AI Scientist**, building with LLMs, GenAI and machine learning
 - 🌱 Currently building an **AI Governance & risk-management framework**
 - 🤖 Into **Generative AI, LLM fine-tuning, NLP & RAG**
 - 🔭 Also explored **Quantum Computing, Deep Learning & Embedded Systems**
