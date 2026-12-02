@@ -13,6 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=Aaisha-Rani&label=Profile%20views&color=9b5de5&style=flat-square" alt="profile views"/>
   <a href="https://github.com/Aaisha-Rani?tab=followers"><img src="https://img.shields.io/github/followers/Aaisha-Rani?label=Followers&style=flat-square&color=c77dff&logo=github" alt="followers"/></a>
   <a href="https://www.linkedin.com/in/aaisha-rani-499a5a128/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@guptaaaisha"><img src="https://img.shields.io/badge/-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://x.com/aaishae1111"><img src="https://img.shields.io/badge/-@aaishae1111-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
