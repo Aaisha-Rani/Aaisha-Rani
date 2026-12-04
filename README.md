@@ -111,23 +111,6 @@ Grover's, Bernstein-Vazirani, quantum teleportation and noise mitigation on real
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aaisha-Rani&theme=tokyonight" alt="profile details"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aaisha-Rani&theme=tokyonight" alt="stats"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aaisha-Rani&theme=tokyonight" alt="top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aaisha-Rani&theme=tokyonight&hide_border=true&border_radius=12" alt="streak"/>
-</p>
-
----
-
 <p align="center">
   <i>“Keep exploring — the universe is under no obligation to make sense, but code is.”</i> ✨
 </p>
