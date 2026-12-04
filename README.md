@@ -1,11 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6FD8&height=200&section=header&text=Hi%2C%20I'm%20Aaisha%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Scientist%20%E2%80%A2%20GenAI%20%E2%80%A2%20AI%20Governance&descAlignY=60&descSize=18" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6FD8&height=200&section=header&text=Hi%2C%20I'm%20Aaisha%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20GenAI%20%E2%80%A2%20AI%20Governance&descAlignY=60&descSize=18" alt="header"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=AI+Scientist+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+with+LLMs%2C+LangChain+%26+AWS+Bedrock;Exploring+AI+Governance+%26+Responsible+AI;Coding+since+school+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=AI+Engineer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+with+LLMs%2C+LangChain+%26+AWS+Bedrock;Exploring+AI+Governance+%26+Responsible+AI;Coding+since+school+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,58 +19,20 @@
 
 ---
 
-## 🌺 About Me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="34"/> About Me
 
-I'm an **AI Scientist** who has been coding since school. I work across the full life of an AI system: **building** it with LLMs and generative AI, **shipping** it on the cloud, and **governing** it so it stays safe, fair and accountable.
+<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/290079079-231375ce-58a3-4c3b-85c8-44ea51d1318f.gif" alt="working illustration"/>
 
-```python
-class AaishaRani:
-    role      = "AI Scientist"
-    based_in  = "India"
-    coding    = "since school"
-    focus     = ["Generative AI", "LLMs & RAG", "Responsible AI"]
-    toolkit   = ["Python", "LangChain", "Hugging Face", "AWS Bedrock", "SageMaker"]
-    exploring = ["AI governance", "quantum computing"]
+I'm **Aaisha**, an **AI Engineer** from India, coding since school. I build generative AI that is genuinely useful, and the guardrails that keep it **fair and accountable**.
 
-    def mission(self):
-        return "Build AI that is powerful, useful and accountable."
-```
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="22"/> &nbsp;**Generative AI & LLMs**: fine-tuning Llama 2, RAG pipelines and chatbots with LangChain and Ollama<br/><br/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" width="22"/> &nbsp;**AI in production**: GenAI apps on AWS Bedrock and Amazon SageMaker<br/><br/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="22"/> &nbsp;**Responsible AI**: governance frameworks and risk checklists from real-world case studies<br/><br/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Page%20Facing%20Up.png" width="22"/> &nbsp;**NLP & automation**: structured data from messy documents, like PDF resumes<br/><br/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="22"/> &nbsp;**Also explored**: deep learning, computer vision, quantum computing and embedded systems<br/><br/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Envelope%20with%20Arrow.png" width="22"/> &nbsp;**Let's connect** on [LinkedIn](https://www.linkedin.com/in/aaisha-rani-499a5a128/) or [Medium](https://medium.com/@guptaaaisha)
 
-### 💡 What I do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🧠 Generative AI & LLMs**<br/>
-Fine-tune open models like Llama 2, and build RAG pipelines and chatbots with LangChain, OpenAI and Ollama.
-
-</td>
-<td width="50%" valign="top">
-
-**🛡️ Responsible AI & governance**<br/>
-Design risk-management frameworks and checklists for AI, grounded in real-world cases such as AI in hiring.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**☁️ AI in production**<br/>
-Ship GenAI apps on AWS Bedrock and Amazon SageMaker, using models like Claude, Llama 2 and Stable Diffusion.
-
-</td>
-<td width="50%" valign="top">
-
-**📄 NLP & automation**<br/>
-Turn messy documents into clean, structured data, like extracting candidate details from PDF resumes.
-
-</td>
-</tr>
-</table>
-
-🔬 **Also explored:** deep learning, computer vision, quantum computing and embedded systems.<br/>
-📫 **Let's connect:** I'm always happy to talk GenAI, LLMs and responsible AI on [LinkedIn](https://www.linkedin.com/in/aaisha-rani-499a5a128/) or [Medium](https://medium.com/@guptaaaisha).
+<br clear="right"/>
 
 ---
 
