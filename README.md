@@ -21,14 +21,56 @@
 
 ## 🌺 About Me
 
-I'm an **AI Scientist** from India 🇮🇳, coding since school. I design, build and govern AI systems, from fine-tuned LLMs and RAG pipelines to the responsible-AI frameworks that keep them safe, fair and accountable.
+I'm an **AI Scientist** who has been coding since school. I work across the full life of an AI system: **building** it with LLMs and generative AI, **shipping** it on the cloud, and **governing** it so it stays safe, fair and accountable.
 
-- 🧠 **Generative AI & LLMs**: fine-tuning Llama 2, and building RAG pipelines and chatbots with LangChain, OpenAI and Ollama
-- ☁️ **AI on the cloud**: shipping GenAI apps on AWS Bedrock and Amazon SageMaker
-- 🛡️ **AI governance**: risk-management frameworks and checklists for responsible AI, grounded in real-world case studies
-- 📄 **NLP & automation**: resume parsing and structured data extraction from documents
-- 🔬 **Also explored**: deep learning, computer vision, quantum computing and embedded systems
-- 📫 **Let's connect** on [LinkedIn](https://www.linkedin.com/in/aaisha-rani-499a5a128/)
+```python
+class AaishaRani:
+    role      = "AI Scientist"
+    based_in  = "India"
+    coding    = "since school"
+    focus     = ["Generative AI", "LLMs & RAG", "Responsible AI"]
+    toolkit   = ["Python", "LangChain", "Hugging Face", "AWS Bedrock", "SageMaker"]
+    exploring = ["AI governance", "quantum computing"]
+
+    def mission(self):
+        return "Build AI that is powerful, useful and accountable."
+```
+
+### 💡 What I do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 Generative AI & LLMs**<br/>
+Fine-tune open models like Llama 2, and build RAG pipelines and chatbots with LangChain, OpenAI and Ollama.
+
+</td>
+<td width="50%" valign="top">
+
+**🛡️ Responsible AI & governance**<br/>
+Design risk-management frameworks and checklists for AI, grounded in real-world cases such as AI in hiring.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**☁️ AI in production**<br/>
+Ship GenAI apps on AWS Bedrock and Amazon SageMaker, using models like Claude, Llama 2 and Stable Diffusion.
+
+</td>
+<td width="50%" valign="top">
+
+**📄 NLP & automation**<br/>
+Turn messy documents into clean, structured data, like extracting candidate details from PDF resumes.
+
+</td>
+</tr>
+</table>
+
+🔬 **Also explored:** deep learning, computer vision, quantum computing and embedded systems.<br/>
+📫 **Let's connect:** I'm always happy to talk GenAI, LLMs and responsible AI on [LinkedIn](https://www.linkedin.com/in/aaisha-rani-499a5a128/) or [Medium](https://medium.com/@guptaaaisha).
 
 ---
 
